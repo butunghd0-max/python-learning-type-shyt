@@ -4,6 +4,8 @@ A structured collection of Python console applications and scripts developed to 
 
 Most of these projects come from things I actually use or think about: robotics, 3D printing, anime, and engineering math. Nothing here was built from a tutorial. Each project started as a question like "how does PID tuning actually work?" or "how much does a gacha banner really cost?" and turned into working code.
 
+> **Note:** This repository covers work from July 2025 to January 2026 and is no longer being updated. Newer Python projects are published as individual repositories.
+
 ---
 
 ## Table of Contents
