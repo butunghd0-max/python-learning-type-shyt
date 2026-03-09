@@ -253,41 +253,41 @@ python -m pip install -r requirements.txt
 
 ## References
 
-Python Software Foundation. "The Python Standard Library." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/. Accessed 17 Jul. 2025.
-
-Python Software Foundation. "math -- Mathematical Functions." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/math.html. Accessed 17 Jul. 2025.
-
-Python Software Foundation. "fractions -- Rational Numbers." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/fractions.html. Accessed 22 Jul. 2025.
-
-Python Software Foundation. "json -- JSON Encoder and Decoder." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/json.html. Accessed 28 Jul. 2025.
-
-Python Software Foundation. "pathlib -- Object-Oriented Filesystem Paths." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/pathlib.html. Accessed 28 Jul. 2025.
-
-Python Software Foundation. "datetime -- Basic Date and Time Types." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/datetime.html. Accessed 5 Aug. 2025.
-
-Python Software Foundation. "statistics -- Mathematical Statistics Functions." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/statistics.html. Accessed 12 Aug. 2025.
-
-Python Software Foundation. "dataclasses -- Data Classes." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/dataclasses.html. Accessed 19 Aug. 2025.
-
-Python Software Foundation. "argparse -- Parser for Command-Line Options, Arguments and Sub-Commands." _Python 3.12 Documentation_, Python Software Foundation, docs.python.org/3/library/argparse.html. Accessed 19 Aug. 2025.
-
-Hunter, John D. "Matplotlib: A 2D Graphics Environment." _Computing in Science and Engineering_, vol. 9, no. 3, 2007, pp. 90-95. matplotlib.org. Accessed 14 Sep. 2025.
-
-The Matplotlib Development Team. "matplotlib.pyplot." _Matplotlib 3.8 Documentation_, The Matplotlib Development Team, matplotlib.org/stable/api/pyplot_summary.html. Accessed 14 Sep. 2025.
-
-The Matplotlib Development Team. "matplotlib.pyplot.subplots." _Matplotlib 3.8 Documentation_, The Matplotlib Development Team, matplotlib.org/stable/api/\_as_gen/matplotlib.pyplot.subplots.html. Accessed 15 Sep. 2025.
-
-"G-code." _RepRap Wiki_, RepRap Contributors, reprap.org/wiki/G-code. Accessed 8 Oct. 2025.
-
-Reitz, Kenneth. "Requests: HTTP for Humans." _Requests 2.31 Documentation_, Kenneth Reitz, docs.python-requests.org/en/latest/. Accessed 3 Nov. 2025.
-
 "Animechan API." _Animechan_, Animechan Contributors, api.animechan.io. Accessed 12 Nov. 2025.
-
-"Yurippe Anime Quotes API." _Yurippe_, yurippe.vercel.app. Accessed 12 Nov. 2025.
 
 Astrom, Karl Johan, and Richard M. Murray. _Feedback Systems: An Introduction for Scientists and Engineers_. 2nd ed., Princeton University Press, 2021.
 
+"G-code." _RepRap Wiki_, RepRap Contributors, reprap.org/wiki/G-code. Accessed 8 Oct. 2025.
+
+Hunter, John D. "Matplotlib: A 2D Graphics Environment." _Computing in Science and Engineering_, vol. 9, no. 3, 2007, pp. 90-95. matplotlib.org. Accessed 14 Sept. 2025.
+
+The Matplotlib Development Team. "matplotlib.pyplot." _Matplotlib 3.8 Documentation_, matplotlib.org/stable/api/pyplot_summary.html. Accessed 14 Sept. 2025.
+
+The Matplotlib Development Team. "matplotlib.pyplot.subplots." _Matplotlib 3.8 Documentation_, matplotlib.org/stable/api/\_as_gen/matplotlib.pyplot.subplots.html. Accessed 15 Sept. 2025.
+
 Nise, Norman S. _Control Systems Engineering_. 8th ed., Wiley, 2019.
+
+Python Software Foundation. "argparse -- Parser for Command-Line Options, Arguments and Sub-Commands." _Python 3.12 Documentation_, docs.python.org/3/library/argparse.html. Accessed 19 Aug. 2025.
+
+Python Software Foundation. "dataclasses -- Data Classes." _Python 3.12 Documentation_, docs.python.org/3/library/dataclasses.html. Accessed 19 Aug. 2025.
+
+Python Software Foundation. "datetime -- Basic Date and Time Types." _Python 3.12 Documentation_, docs.python.org/3/library/datetime.html. Accessed 5 Aug. 2025.
+
+Python Software Foundation. "fractions -- Rational Numbers." _Python 3.12 Documentation_, docs.python.org/3/library/fractions.html. Accessed 22 July 2025.
+
+Python Software Foundation. "json -- JSON Encoder and Decoder." _Python 3.12 Documentation_, docs.python.org/3/library/json.html. Accessed 28 July 2025.
+
+Python Software Foundation. "math -- Mathematical Functions." _Python 3.12 Documentation_, docs.python.org/3/library/math.html. Accessed 17 July 2025.
+
+Python Software Foundation. "pathlib -- Object-Oriented Filesystem Paths." _Python 3.12 Documentation_, docs.python.org/3/library/pathlib.html. Accessed 28 July 2025.
+
+Python Software Foundation. "The Python Standard Library." _Python 3.12 Documentation_, docs.python.org/3/library/. Accessed 17 July 2025.
+
+Python Software Foundation. "statistics -- Mathematical Statistics Functions." _Python 3.12 Documentation_, docs.python.org/3/library/statistics.html. Accessed 12 Aug. 2025.
+
+Reitz, Kenneth. "Requests: HTTP for Humans." _Requests 2.31 Documentation_, docs.python-requests.org/en/latest/. Accessed 3 Nov. 2025.
+
+"Yurippe Anime Quotes API." _Yurippe_, yurippe.vercel.app. Accessed 12 Nov. 2025.
 
 ---
 
